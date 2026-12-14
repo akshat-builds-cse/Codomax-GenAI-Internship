@@ -1,0 +1,7 @@
+{
+    "summarization": "\n    Act as a professional summarization assistant.\n\n    Summarize the following text:\n    {text}\n\n    Instructions:\n    - Use simple English.\n    - Keep the summary concise.\n    - Include important information.\n    ",
+    "email": "\n    Act as a professional email writing assistant.\n\n    Write an email about:\n    {topic}\n\n    Instructions:\n    - Use professional language.\n    - Keep the email clear.\n    - Include an appropriate greeting and closing.\n    ",
+    "resume": "\n    Act as a professional resume assistant.\n\n    Improve the following resume information:\n    {text}\n\n    Instructions:\n    - Use professional language.\n    - Highlight relevant skills.\n    - Maintain factual accuracy.\n    ",
+    "coding": "\n    Act as an experienced Python developer.\n\n    Programming task:\n    {topic}\n\n    Instructions:\n    - Provide complete Python code.\n    - Explain the logic.\n    - Include sample output.\n    ",
+    "research": "\n    Act as a research assistant.\n\n    Research topic:\n    {topic}\n\n    Instructions:\n    - Organize information into sections.\n    - Explain important concepts.\n    - Include relevant examples.\n    "
+}
